@@ -1,6 +1,6 @@
 cask "cleat" do
-  version "0.4.1"
-  sha256 "48b95b26e98c12bb371e67fa924873267ef351144af6ec33ff6b8b693930f52f"
+  version "0.4.2"
+  sha256 "9b38865deec65a18ac7087760c99d4c5e417d931fc6b5fdc4c9eb8c5e48e1b0b"
 
   url "https://github.com/LuisRibeiroo/cleat/releases/download/v#{version}/Cleat.zip"
   name "Cleat"
